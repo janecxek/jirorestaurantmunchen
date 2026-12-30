@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JIRO Restaurant München · Asian Fusion & Signature Cocktails</title>
+<meta name="description" content="JIRO am Alter Messeplatz 8, direkt an der Theresienwiese: vietnamesische Küche mit japanischen Einflüssen, Sushi Signature Rolls, Lavasteingrill und Signature Cocktails.">
+<meta name="theme-color" content="#0f0c0b">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/saira-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="js/lenis.css">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+<div class="tones" aria-hidden="true"><i class="t0 on"></i><i class="t1"></i><i class="t2"></i></div>
+<div class="nav-sentinel" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-glass" aria-hidden="true"></div>
+  <div class="nav-in wrap">
+    <a class="nav-logo" href="#top" aria-label="JIRO, nach oben" data-en-aria-label="JIRO, back to top"><img src="img/logo.webp" alt="JIRO" width="2400" height="936"></a>
+    <nav class="nav-links" aria-label="Hauptnavigation" data-en-aria-label="Main navigation">
+      <a href="#signatures">Signatures</a>
+      <a href="#menu" data-en="Menu">Speisekarte</a>
+      <a href="#gruppen" data-en="Groups">Gruppen</a>
+      <a href="#bar">Bar</a>
+      <a href="#besuch" data-en="Visit">Besuch</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang-sw" role="group" aria-label="Sprache" data-en-aria-label="Language">
+        <button type="button" data-lang="de" aria-pressed="true">DE</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-red btn-sm nav-cta" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Reserve">Reservieren</a>
+      <button type="button" class="lang-mini" data-lang-toggle aria-label="Switch to English" data-en-aria-label="Auf Deutsch wechseln">EN</button>
+      <button type="button" class="burger" aria-label="Menü öffnen" data-en-aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile overlay menu -->
+<div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menü" data-en-aria-label="Menu" hidden>
+  <div class="mnav-in">
+    <nav class="mnav-links">
+      <a href="#signatures">Signatures</a>
+      <a href="#menu" data-en="Menu">Speisekarte</a>
+      <a href="#gruppen" data-en="Groups">Gruppen</a>
+      <a href="#bar">Bar</a>
+      <a href="#raum" data-en="The room">Der Raum</a>
+      <a href="#besuch" data-en="Visit">Besuch</a>
+    </nav>
+    <div class="mnav-lang" role="group" aria-label="Sprache" data-en-aria-label="Language">
+      <button type="button" data-lang="de" aria-pressed="true">Deutsch</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+    <div class="mnav-cta">
+      <a class="btn btn-red" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a>
+      <a class="btn btn-glass" href="tel:+498959999602" data-en="Call">Anrufen</a>
+      <p class="mnav-meta">Alter Messeplatz 8 · 80339 München<br><a href="tel:+498959999602">089 59999602</a></p>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+<!-- ============ 1 HERO ============ -->
+<section class="hero" data-tone="0" data-fire="hero">
+  <picture class="hero-pic">
+    <source media="(max-aspect-ratio: 4/5)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" alt="Der Gastraum von JIRO am Abend mit Laternen, rotem Neon und Samtstühlen" data-en-alt="JIRO’s dining room at night with lanterns, red neon and velvet chairs" width="2560" height="1440" fetchpriority="high">
+  </picture>
+  <div class="hero-in wrap">
+    <div class="hero-mark">
+      <span class="hero-glow" aria-hidden="true"></span>
+      <h1 class="hero-logo"><img src="img/logo.webp" alt="JIRO Restaurant München" data-en-alt="JIRO Restaurant Munich" width="2400" height="936"></h1>
+    </div>
+    <div class="hero-act">
+      <div class="hero-meta">
+      <p class="hero-tag" data-en="Asian Flavour Journey · Munich">Asian Flavour Journey · München</p>
+      <a class="chip" href="#stimmen">
+        <svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg>
+        <span data-en="4.7 · 729 Google reviews">4,7 · 729 Google-Bewertungen</span>
+      </a>
+      </div>
+      <div class="hero-btns">
+        <a class="btn btn-red btn-lg" id="heroCta" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a>
+        <a class="tlink" href="#menu"><span data-en="Menu">Speisekarte</span> <b aria-hidden="true">›</b></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2 SIGNATURES ============ -->
+<section class="sig sec" id="signatures" data-tone="0">
+  <div class="wrap sec-head">
+    <h2 class="h2" data-appear="up" data-dist="16" data-dur=".7" data-en="Our signatures">Unsere Signatures</h2>
+    <p class="lead" data-appear="up" data-dist="16" data-dur=".7" data-delay=".08" data-en="Vietnamese cooking with Japanese influences and a European touch. Tap a dish to open it.">Vietnamesische Küche mit japanischen Einflüssen und einem europäischen Touch. Tippen Sie auf ein Gericht, um es zu öffnen.</p>
+  </div>
+  <div class="track-wrap">
+    <i class="probe" data-w="wc" aria-hidden="true"></i><i class="probe" data-w="wo" aria-hidden="true"></i><i class="probe" data-w="ws" aria-hidden="true"></i>
+    <div class="track" id="track" tabindex="0" aria-label="Signature-Gerichte" data-en-aria-label="Signature dishes">
+      <article class="dc" aria-expanded="false">
+        <div class="dc-media" style="--op:50% 64%"><img src="img/d-sake-t.webp" alt="Flambierte Sake &amp; T Rolls werden serviert" data-en-alt="Flambéed Sake &amp; T rolls being served" decoding="async" width="1536" height="2048"><i class="dc-veil"></i></div>
+        <button type="button" class="dc-hit" aria-label="Sake &amp; T Roll öffnen" data-en-aria-label="Open Sake &amp; T Roll"></button>
+        <div class="dc-closed"><span class="dc-n">01</span><h3 class="dc-t">Sake &amp; T Roll</h3><div class="dc-row"><span class="pr" data-p="21"></span><span class="dc-plus" aria-hidden="true"></span></div></div>
+        <div class="dc-spine" aria-hidden="true"><span>Sake &amp; T Roll</span></div>
+        <div class="dc-open"><div class="dc-open-in"><span class="dc-n">01 · Signature Roll</span><h3 class="dc-t">Sake &amp; T Roll</h3><p data-en="Ebi tempura, avocado, mango and truffle cream, wrapped in flambéed salmon and fresh truffle.">Ebi Tempura, Avocado, Mango und Trüffel-Creme, umhüllt von flambiertem Lachs und frischem Trüffel.</p><div class="dc-foot"><span class="pr pr-big" data-p="21"></span><a class="btn btn-red btn-sm" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a><button type="button" class="dc-x" aria-label="Schließen" data-en-aria-label="Close"></button></div></div></div>
+      </article>
+      <article class="dc" aria-expanded="false">
+        <div class="dc-media" style="--op:50% 52%"><img src="img/d-rolls.webp" alt="Signature Rolls mit Lotus-Chips und essbaren Blüten" data-en-alt="Signature rolls with lotus chips and edible flowers" decoding="async" width="1440" height="1920"><i class="dc-veil"></i></div>
+        <button type="button" class="dc-hit" aria-label="Signature Rolls öffnen" data-en-aria-label="Open signature rolls"></button>
+        <div class="dc-closed"><span class="dc-n">02</span><h3 class="dc-t">Signature Rolls</h3><div class="dc-row"><span class="pr" data-p="20" data-p2="22"></span><span class="dc-plus" aria-hidden="true"></span></div></div>
+        <div class="dc-spine" aria-hidden="true"><span>Signature Rolls</span></div>
+        <div class="dc-open"><div class="dc-open-in"><span class="dc-n">02 · Sushi</span><h3 class="dc-t">Signature Rolls</h3><p data-en="Funky Futo, Rolax with shaved truffle, Tuna Dragon and the Ocean Crunch with soft shell crab.">Funky Futo, Rolax mit gehobeltem Trüffel, Tuna Dragon und die Ocean Crunch mit Soft Shell Crab.</p><div class="dc-foot"><span class="pr pr-big" data-p="20" data-p2="22"></span><a class="btn btn-red btn-sm" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a><button type="button" class="dc-x" aria-label="Schließen" data-en-aria-label="Close"></button></div></div></div>
+      </article>
+      <article class="dc" aria-expanded="false">
+        <div class="dc-media" style="--op:50% 50%"><img src="img/d-omakase.webp" alt="Nigiri und Sashimi auf dunklem Schiefer" data-en-alt="Nigiri and sashimi on dark slate" decoding="async" width="1440" height="1440"><i class="dc-veil"></i></div>
+        <button type="button" class="dc-hit" aria-label="Omakase für 2 öffnen" data-en-aria-label="Open Omakase for 2"></button>
+        <div class="dc-closed"><span class="dc-n">03</span><h3 class="dc-t" data-en="Omakase for 2">Omakase für 2</h3><div class="dc-row"><span class="pr" data-p="80"></span><span class="dc-plus" aria-hidden="true"></span></div></div>
+        <div class="dc-spine" aria-hidden="true"><span data-en="Omakase for 2">Omakase für 2</span></div>
+        <div class="dc-open"><div class="dc-open-in"><span class="dc-n" data-en="03 · Sushi platter for 2">03 · Sushiplatte für 2</span><h3 class="dc-t">JIRO Omakase</h3><p data-en="Omakase means “I leave it to you”: the sushi chef chooses the seasonal specialities for your platter.">Omakase heißt „ich überlasse es dir“: Der Sushi-Koch wählt die saisonalen Spezialitäten für Ihre Platte.</p><div class="dc-foot"><span class="pr pr-big" data-p="80"></span><a class="btn btn-red btn-sm" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a><button type="button" class="dc-x" aria-label="Schließen" data-en-aria-label="Close"></button></div></div></div>
+      </article>
+      <article class="dc" aria-expanded="false">
+        <div class="dc-media" style="--op:50% 50%"><img src="img/d-shaken-beef.webp" alt="Angebratene Rindfleischwürfel mit Chili auf schwarzem Teller" data-en-alt="Seared beef cubes with chilli on a black plate" decoding="async" width="1440" height="1440"><i class="dc-veil"></i></div>
+        <button type="button" class="dc-hit" aria-label="Shaken Beef öffnen" data-en-aria-label="Open Shaken Beef"></button>
+        <div class="dc-closed"><span class="dc-n">04</span><h3 class="dc-t">Shaken Beef</h3><div class="dc-row"><span class="pr" data-p="26"></span><span class="dc-plus" aria-hidden="true"></span></div></div>
+        <div class="dc-spine" aria-hidden="true"><span>Shaken Beef</span></div>
+        <div class="dc-open"><div class="dc-open-in"><span class="dc-n">04 · Chef’s Recommendation</span><h3 class="dc-t">Shaken Beef</h3><p data-en="Tender rib-eye cubes from the wok with oyster sauce, sweet potato fries and shimeji mushrooms.">Zarte Rib-Eye-Würfel aus dem Wok mit Austernsauce, Süßkartoffel-Pommes und Shimeji-Pilzen.</p><div class="dc-foot"><span class="pr pr-big" data-p="26"></span><a class="btn btn-red btn-sm" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a><button type="button" class="dc-x" aria-label="Schließen" data-en-aria-label="Close"></button></div></div></div>
+      </article>
+      <article class="dc" aria-expanded="false">
+        <div class="dc-media" style="--op:50% 74%"><img src="img/d-curry.webp" alt="Ein Koch richtet das JIRO Red Curry am Pass an" data-en-alt="A chef plating the JIRO Red Curry at the pass" decoding="async" width="1440" height="1920"><i class="dc-veil"></i></div>
+        <button type="button" class="dc-hit" aria-label="JIRO Red Curry öffnen" data-en-aria-label="Open JIRO Red Curry"></button>
+        <div class="dc-closed"><span class="dc-n">05</span><h3 class="dc-t">JIRO Red Curry</h3><div class="dc-row"><span class="pr" data-p="20" data-from="1"></span><span class="dc-plus" aria-hidden="true"></span></div></div>
+        <div class="dc-spine" aria-hidden="true"><span>Red Curry</span></div>
+        <div class="dc-open"><div class="dc-open-in"><span class="dc-n">05 · Chef’s Recommendation</span><h3 class="dc-t">JIRO Red Curry</h3><p data-en="House-made red curry sauce, mildly spicy, with seasonal vegetables and fragrant rice. With chicken, duck, tofu or gambas.">Hausgemachte rote Curry-Sauce, leicht scharf, mit saisonalem Gemüse und duftendem Reis. Mit Hähnchen, Ente, Tofu oder Gambas.</p><div class="dc-foot"><span class="pr pr-big" data-p="20" data-p2="25"></span><a class="btn btn-red btn-sm" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a><button type="button" class="dc-x" aria-label="Schließen" data-en-aria-label="Close"></button></div></div></div>
+      </article>
+      <article class="dc" aria-expanded="false">
+        <div class="dc-media" style="--op:50% 96%"><img src="img/d-yaki-sake.webp" alt="Limette wird über gegrilltes Lachsfilet gepresst" data-en-alt="Lime squeezed over grilled salmon fillet" decoding="async" width="1440" height="1920"><i class="dc-veil"></i></div>
+        <button type="button" class="dc-hit" aria-label="Yaki Sake öffnen" data-en-aria-label="Open Yaki Sake"></button>
+        <div class="dc-closed"><span class="dc-n">06</span><h3 class="dc-t">Yaki Sake</h3><div class="dc-row"><span class="pr" data-p="24"></span><span class="dc-plus" aria-hidden="true"></span></div></div>
+        <div class="dc-spine" aria-hidden="true"><span>Yaki Sake</span></div>
+        <div class="dc-open"><div class="dc-open-in"><span class="dc-n" data-en="06 · From the grill">06 · Vom Grill</span><h3 class="dc-t">Yaki Sake</h3><p data-en="200 g grilled salmon fillet with pan-fried vegetables, teriyaki glaze and ikura.">200 g gegrilltes Lachsfilet mit gebratenem Gemüse, Teriyaki-Glasur und Ikura.</p><div class="dc-foot"><span class="pr pr-big" data-p="24"></span><a class="btn btn-red btn-sm" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a><button type="button" class="dc-x" aria-label="Schließen" data-en-aria-label="Close"></button></div></div></div>
+      </article>
+      <article class="dc" aria-expanded="false">
+        <div class="dc-media" style="--op:50% 100%"><img src="img/d-mango.webp" alt="Mango Sticky Rice mit blauem Klebreis und frischer Mango" data-en-alt="Mango sticky rice with blue sticky rice and fresh mango" decoding="async" width="1440" height="1920"><i class="dc-veil"></i></div>
+        <button type="button" class="dc-hit" aria-label="Mango Sticky Rice öffnen" data-en-aria-label="Open Mango Sticky Rice"></button>
+        <div class="dc-closed"><span class="dc-n">07</span><h3 class="dc-t">Mango Sticky Rice</h3><div class="dc-row"><span class="pr" data-p="14"></span><span class="dc-plus" aria-hidden="true"></span></div></div>
+        <div class="dc-spine" aria-hidden="true"><span>Mango Sticky Rice</span></div>
+        <div class="dc-open"><div class="dc-open-in"><span class="dc-n">07 · Dessert</span><h3 class="dc-t">Mango Sticky Rice</h3><p data-en="Sticky rice, air-flown mango, coconut milk and peanuts.">Klebreis, Flugmango, Kokosmilch und Erdnüsse.</p><div class="dc-foot"><span class="pr pr-big" data-p="14"></span><a class="btn btn-red btn-sm" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a><button type="button" class="dc-x" aria-label="Schließen" data-en-aria-label="Close"></button></div></div></div>
+      </article>
+    </div>
+  </div>
+  <div class="wrap ctrl" data-for="track">
+    <button type="button" class="arw" data-dir="-1" aria-label="Zurück" data-en-aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="arw" data-dir="1" aria-label="Weiter" data-en-aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="prog" aria-hidden="true"><i></i></div>
+    <span class="hint" data-en="Swipe or drag for more">Wischen oder ziehen für mehr</span>
+  </div>
+</section>
+
+<!-- ============ 3 MENU ============ -->
+<section class="menu sec ldsec" id="menu" data-tone="1">
+  <svg class="ld ld-lanterns" viewBox="0 0 260 270" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M60 0V44"/><path d="M48 44H72"/><path d="M40 50H80L86 78H34Z"/><path d="M48 50L45 78M56 50L55 78M64 50L65 78M72 50L75 78"/><path d="M28 84H92L98 122H22Z"/><path d="M38 84L34 122M50 84L48 122M62 84V122M74 84L76 122M86 84L90 122"/><path d="M36 128H84L78 154H42Z"/><path d="M48 128L50 154M60 128V154M72 128L70 154"/><path d="M54 162C54 172 66 172 66 162"/><path d="M190 0V60"/><path d="M174 60H206V70H174Z"/><path d="M190 70C234 70 242 110 242 150C242 190 234 226 190 226C146 226 138 190 138 150C138 110 146 70 190 70Z"/><path d="M144 102C170 110 210 110 236 102"/><path d="M140 130C170 138 210 138 240 130"/><path d="M140 162C170 170 210 170 240 162"/><path d="M146 194C170 202 210 202 234 194"/><path d="M174 226H206V236H174Z"/><path d="M190 236V266M184 266L190 252L196 266"/></g></svg>
+  <svg class="ld ld-bowl" viewBox="0 0 240 220" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M24 110H216"/><path d="M24 110C24 160 70 192 120 192C170 192 216 160 216 110"/><path d="M94 192L100 206H140L146 192"/><path d="M54 110C70 96 90 124 108 104C124 90 140 120 160 102C172 92 182 106 190 100"/><path d="M150 104C158 92 170 90 176 96C168 104 160 106 150 104"/><path d="M140 106L232 30"/><path d="M152 108L238 42"/><path d="M84 92C72 76 96 66 84 46C76 34 88 24 84 12"/><path d="M118 90C106 72 132 62 118 40"/><path d="M152 92C142 78 162 70 152 52"/></g></svg>
+  <div class="wrap">
+    <div class="sec-head menu-head">
+      <h2 class="h2" data-appear="up" data-dist="16" data-dur=".7" data-en="The menu">Die Speisekarte</h2>
+      <p class="lead" data-appear="up" data-dist="16" data-dur=".7" data-delay=".08" data-en="A selection from our menu. All dishes and allergens are in the PDF menus.">Eine Auswahl aus unserer Karte. Alle Gerichte und Allergene finden Sie in den&nbsp;PDF-Karten.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Kapitel" data-en-aria-label="Chapters">
+      <button type="button" role="tab" id="tab-0" aria-controls="mp-0" aria-selected="true" data-en="Starters">Vorspeisen</button>
+      <button type="button" role="tab" id="tab-1" aria-controls="mp-1" aria-selected="false" tabindex="-1">Sushi &amp; Rolls</button>
+      <button type="button" role="tab" id="tab-2" aria-controls="mp-2" aria-selected="false" tabindex="-1" data-en="Mains">Hauptgerichte</button>
+      <button type="button" role="tab" id="tab-3" aria-controls="mp-3" aria-selected="false" tabindex="-1">Desserts</button>
+      <button type="button" role="tab" id="tab-4" aria-controls="mp-4" aria-selected="false" tabindex="-1">Drinks</button>
+      <i class="tab-ink" aria-hidden="true"></i>
+    </div>
+    <div class="menu-cta"><a class="btn btn-red btn-sm" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a></div>
+    <div class="mpanels">
+      <div class="mp on" role="tabpanel" id="mp-0" aria-labelledby="tab-0">
+        <div class="mr"><div><h3>Fleur de Sel Edamame</h3><p data-en="Sea salt, chilli flakes">Meersalz, Chiliflocken</p></div><span class="pr" data-p="6"></span></div>
+        <div class="mr"><div><h3 data-en="Nem “Classic” (2 pcs)">Nem „Classic“ (2 Stk.)</h3><p data-en="Vietnamese spring roll with prawns, chicken, shiitake and glass noodles, fish sauce vinaigrette">Vietnamesische Frühlingsrolle mit Garnelen, Hähnchen, Shiitake und Glasnudeln, Fischsaucen-Vinaigrette</p></div><span class="pr" data-p="8"></span></div>
+        <div class="mr"><div><h3 data-en="La Lot skewers">La Lot Spieße</h3><p data-en="Grilled beef rolled in wild pepper leaves, lemongrass, house-made peanut sauce">Gegrilltes Rindfleisch in Wild-Pfeffer-Blättern, Zitronengras, hausgemachte Erdnusssoße</p></div><span class="pr" data-p="9"></span></div>
+        <div class="mr"><div><h3>Yamayaki Spareribs</h3><p data-en="Whisky teriyaki glaze, crispy onions, toasted sesame">Whisky-Teriyaki-Glasur, knusprige Röstzwiebeln, gerösteter Sesam</p></div><span class="pr" data-p="12"></span></div>
+        <div class="mr"><div><h3>Avocado Mango Tartare</h3><p data-en="Avocado guacamole, crispy rice, truffle crème fraîche, sweet potato chips">Avocado-Guacamole, knuspriger Reis, Trüffel-Crème-fraîche, Süßkartoffelchips</p></div><span class="pr" data-p="11"></span></div>
+        <div class="mr"><div><h3>Hamachi Tiradito</h3><p data-en="Japanese yellowtail, orange chilli ponzu, lime, pickled red onions">Japanische Gelbschwanzmakrele, Orange-Chili-Ponzu, Limette, eingelegte rote Zwiebeln</p></div><span class="pr" data-p="14"></span></div>
+        <div class="mr"><div><h3 data-en="Pork Gyoza (4 pcs)">Pork Gyoza (4 Stk.)</h3><p data-en="Steamed and pan-fried, house-made kimchi, sesame, hot &amp; sour sauce">Gedämpft und knusprig angebraten, hausgemachtes Kimchi, Sesam, Hot &amp; Sour Sauce</p></div><span class="pr" data-p="11"></span></div>
+        <div class="mr"><div><h3>Zensai Sharing Plates</h3><p data-en="Starter platter for 2: summer roll, La Lot Yaki, papaya salad, spring rolls, dumpling">Vorspeisenplatte für 2: Sommerrolle, Lalot Yaki, Papaya-Salat, Frühlingsrollen, Dumpling</p></div><span class="pr" data-p="28"></span></div>
+      </div>
+      <div class="mp" role="tabpanel" id="mp-1" aria-labelledby="tab-1">
+        <div class="mr"><div><h3>Funky Futo Roll</h3><p data-en="Futomaki with salmon, tuna, hamachi, tobiko, creamy yuzu miso">Futomaki mit Lachs, Thunfisch, Hamachi, Tobiko, cremigem Yuzu-Miso</p></div><span class="pr" data-p="20"></span></div>
+        <div class="mr"><div><h3>Rolax Roll</h3><p data-en="Salmon, avocado truffle cream, salmon wrap, shaved truffle, tobiko">Lachs, Avocado-Trüffel-Creme, Lachsmantel, gehobelte Trüffel, Tobiko</p></div><span class="pr" data-p="21"></span></div>
+        <div class="mr"><div><h3>Tuna Dragon Roll</h3><p data-en="Crispy tempura prawn and avocado wrapped in fresh tuna, teriyaki, wasabi mayo">Knusprige Tempura-Garnele und Avocado, ummantelt mit frischem Thunfisch, Teriyaki, Wasabi-Mayo</p></div><span class="pr" data-p="21"></span></div>
+        <div class="mr"><div><h3>Sake &amp; T Roll</h3><p data-en="Ebi tempura, avocado, mango, truffle cream, flambéed salmon, fresh truffle">Ebi Tempura, Avocado, Mango, Trüffel-Creme, flambierter Lachs, frischer Trüffel</p></div><span class="pr" data-p="21"></span></div>
+        <div class="mr"><div><h3>Ocean Crunch Roll</h3><p data-en="Soft shell crab, avocado and cucumber, salmon and ikura, chilli mayo">Soft Shell Crab, Avocado und Gurke, Lachs und Ikura, Chili-Mayo</p></div><span class="pr" data-p="22"></span></div>
+        <div class="mr"><div><h3 data-en="JIRO Omakase for 2">JIRO Omakase für 2</h3><p data-en="Sushi platter with the chef’s seasonal specialities">Sushiplatte mit den saisonalen Spezialitäten des Kochs</p></div><span class="pr" data-p="80"></span></div>
+        <div class="mr"><div><h3>Crunchy Salmon</h3><p data-en="Salmon tartare, avocado, mango cucumber salsa, eel sauce, wasabi mayo">Lachs-Tatar, Avocado, Mango-Gurken-Salsa, Aal-Sauce, Wasabi-Mayo</p></div><span class="pr" data-p="19"></span></div>
+        <div class="mr"><div><h3 data-en="Sashimi Mix (9 pcs)">Sashimi Mix (9 Stk.)</h3><p data-en="Salmon and yellowfin tuna">Lachs und Yellowfin Tuna</p></div><span class="pr" data-p="28"></span></div>
+      </div>
+      <div class="mp" role="tabpanel" id="mp-2" aria-labelledby="tab-2">
+        <div class="mr"><div><h3>Flame &amp; Pepper</h3><p data-en="250 g entrecôte from the lava-stone grill, pepper sauce, king oyster mushrooms, crispy onions">250 g Entrecôte vom Lavasteingrill, Pfeffersauce, Kräuterseitlinge, Röstzwiebeln</p></div><span class="pr" data-p="28"></span></div>
+        <div class="mr"><div><h3>Duroc Tonkatsu</h3><p data-en="Crispy Duroc pork, balsamic teriyaki reduction">Knuspriges Duroc-Schwein, Balsamico-Teriyaki-Reduktion</p></div><span class="pr" data-p="24"></span></div>
+        <div class="mr"><div><h3>Zen Teufel</h3><p data-en="Grilled monkfish, parsnip purée, green asparagus, calamansi glaze">Gegrillter Seeteufel, Pastinakenpüree, grüner Spargel, Kalamansi-Glasur</p></div><span class="pr" data-p="26"></span></div>
+        <div class="mr"><div><h3>JIRO Red Curry</h3><p data-en="House-made red curry, seasonal vegetables, rice; tofu, chicken, duck or gambas">Hausgemachtes rotes Curry, saisonales Gemüse, Reis; Tofu, Hähnchen, Ente oder Gambas</p></div><span class="pr" data-p="20" data-p2="25"></span></div>
+        <div class="mr"><div><h3>Shaken Beef</h3><p data-en="Rib-eye cubes, oyster sauce, sweet potato fries, shimeji mushrooms">Rib-Eye-Würfel, Austernsauce, Süßkartoffel-Pommes, Shimeji-Pilze</p></div><span class="pr" data-p="26"></span></div>
+        <div class="mr"><div><h3>Fried Rice Duck</h3><p data-en="Fried jasmine rice, crispy duck, seasonal vegetables, creamy peanut sauce">Gebratener Jasminreis, knusprige Ente, saisonales Gemüse, cremige Erdnusssauce</p></div><span class="pr" data-p="21"></span></div>
+        <div class="mr"><div><h3>Truffle Udon Prawns</h3><p data-en="Udon, prawns, truffle butter dashi, onsen egg, freshly grated black truffle">Udon, Garnelen, Trüffel-Butter-Dashi, Onsen-Ei, frisch geriebener schwarzer Trüffel</p></div><span class="pr" data-p="26"></span></div>
+        <div class="mr"><div><h3>Bún Bowl</h3><p data-en="Lukewarm rice noodles, herbs, peanuts, nuoc mam lime vinaigrette, crispy spring rolls">Lauwarme Reisnudeln, Kräuter, Erdnüsse, Nuoc-Mam-Limetten-Vinaigrette, knusprige Frühlingsrollen</p></div><span class="pr" data-p="20" data-p2="24"></span></div>
+      </div>
+      <div class="mp" role="tabpanel" id="mp-3" aria-labelledby="tab-3">
+        <div class="mr"><div><h3>Mango Sticky Rice</h3><p data-en="Sticky rice, air-flown mango, coconut milk, peanuts">Klebreis, Flugmango, Kokosmilch, Erdnüsse</p></div><span class="pr" data-p="14"></span></div>
+        <div class="mr"><div><h3 data-en="Chocolate soufflé">Schoko-Soufflé</h3><p data-en="With sesame ice cream">Mit Sesam-Eis</p></div><span class="pr" data-p="12"></span></div>
+        <div class="mr"><div><h3>Banana Bliss</h3><p data-en="Baked banana balls, honey, matcha ice cream">Gebackene Bananenbällchen, Honig, Matcha-Eis</p></div><span class="pr" data-p="12"></span></div>
+        <div class="mr"><div><h3 data-en="Three kinds of mochi ice cream">3erlei Mochi Eis</h3><p data-en="Three different mochi ice creams">Drei verschiedene Mochi-Eis</p></div><span class="pr" data-p="11"></span></div>
+        <div class="mr"><div><h3 data-en="Scoop of ice cream or sorbet">Kugel Eis oder Sorbet</h3><p data-en="Ask the team for today’s flavours">Die Sorten des Tages verrät Ihnen unser Team</p></div><span class="pr" data-p="4"></span></div>
+      </div>
+      <div class="mp" role="tabpanel" id="mp-4" aria-labelledby="tab-4">
+        <div class="mr"><div><h3>Jirogroni</h3><p>Shochu, Antica Formula, Campari</p></div><span class="pr" data-p="14"></span></div>
+        <div class="mr"><div><h3>Matcha Sour</h3><p data-en="Rose sake, gin, sweet &amp; sour, matcha, egg white">Rose Sake, Gin, Sweet &amp; Sour, Matcha, Eiweiß</p></div><span class="pr" data-p="13"></span></div>
+        <div class="mr"><div><h3>Yuzu Fuego</h3><p data-en="Mango, chilli, tequila, mango purée, yuzu sake, lemon">Mango, Chili, Tequila, Mango-Püree, Yuzu Sake, Zitrone</p></div><span class="pr" data-p="14"></span></div>
+        <div class="mr"><div><h3>Kimary</h3><p data-en="Spicy infused vodka, tomato juice, kimchi, lime">Spicy Infused Vodka, Tomatensaft, Kimchi, Limette</p></div><span class="pr" data-p="14"></span></div>
+        <div class="mr"><div><h3>893 Ryotey</h3><p data-en="Duke Gin, Lion’s Vodka, tequila, rum, Midori, yuzu">Duke Gin, Lion’s Vodka, Tequila, Rum, Midori, Yuzu</p></div><span class="pr" data-p="15"></span></div>
+        <div class="mr"><div><h3 data-en="Kill Bill (teapot for 2)">Kill Bill (Teekanne für 2)</h3><p data-en="Duke Rough Gin, lemon, passion fruit, lychee, ginger beer">Duke Rough Gin, Zitrone, Maracuja, Litschi, Ginger Beer</p></div><span class="pr" data-p="28"></span></div>
+        <div class="mr"><div><h3>Yuzu Sprizz</h3><p data-en="Aperitif: yuzu limoncello, Chambord, frizzante">Aperitif: Yuzu Limoncello, Chambord, Frizzante</p></div><span class="pr" data-p="9.5"></span></div>
+        <div class="mr"><div><h3>Lassi de Luxe</h3><p data-en="Mocktail: mango, yoghurt, condensed milk">Mocktail: Mango, Joghurt, Kondensmilch</p></div><span class="pr" data-p="9"></span></div>
+      </div>
+    </div>
+    <div class="pdfs">
+      <a href="menu/jiro-speisekarte.pdf" target="_blank" rel="noopener"><span data-en="Food menu">Speisekarte</span> <small>PDF</small></a>
+      <a href="menu/jiro-business-lunch.pdf" target="_blank" rel="noopener"><span>Business Lunch</span> <small>PDF</small></a>
+      <a href="menu/jiro-getraenke-dessert.pdf" target="_blank" rel="noopener"><span data-en="Drinks &amp; desserts">Getränke &amp; Dessert</span> <small>PDF</small></a>
+      <a href="menu/jiro-sharing-menues.pdf" target="_blank" rel="noopener"><span data-en="Sharing menus">Sharing-Menüs</span> <small>PDF</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4 FIRE ============ -->
+<section class="fire" id="flame" data-tone="0" data-fire="fire">
+  <picture class="fire-pic">
+    <source media="(max-width: 760px), (max-aspect-ratio: 4/5)" srcset="img/fire.webp">
+    <img src="img/fire-wide.webp" alt="Flame &amp; Pepper: Entrecôte vom Lavasteingrill" data-en-alt="Flame &amp; Pepper: entrecôte from the lava-stone grill" loading="lazy" decoding="async" width="2400" height="1350">
+  </picture>
+  <i class="scrim scrim-fire" aria-hidden="true"></i>
+  <div class="fire-in wrap">
+    <div class="fire-txt">
+      <span class="fire-glow" aria-hidden="true"></span>
+      <p class="label">Chef’s Recommendation</p>
+      <h2 class="fire-h" aria-label="Flame &amp; Pepper"><span class="fh-a" aria-hidden="true">Flame &amp; Pepper</span><span class="fh-b" aria-hidden="true">Flame &amp; Pepper</span></h2>
+      <p class="fire-p" data-en="250 g entrecôte from the lava-stone grill, with house-made pepper sauce, pan-fried king oyster mushrooms and crispy onions.">250 g Entrecôte vom Lavasteingrill, mit hausgemachter Pfeffersauce, gebratenen Kräuterseitlingen und&nbsp;Röstzwiebeln.</p>
+      <p class="fire-price"><span class="pr" data-p="28"></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 FORMATS ============ -->
+<section class="fmt sec ldsec" id="formate" data-tone="2">
+  <svg class="ld ld-flame ld-amber" viewBox="0 0 160 220" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M80 212C36 206 18 168 30 128C38 102 52 92 54 70C70 84 72 104 70 116C86 96 82 62 98 30C104 14 112 8 116 4C112 40 140 64 148 112C156 164 130 206 80 212Z"/><path d="M80 196C56 192 48 170 58 146C64 132 72 128 72 112C86 124 88 142 84 156C96 146 100 128 104 114C118 134 122 160 112 178C104 192 94 196 80 196Z"/><path d="M124 40q4-6 8-2"/><path d="M40 60q2-6 7-4"/></g></svg>
+  <svg class="ld ld-chop" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18L258 92"/><path d="M14 4L266 68"/><path d="M249.0 92.0a27 27 0 1 0 54 0a27 27 0 1 0 -54 0"/><path d="M259.0 92.0a17 17 0 1 0 34 0a17 17 0 1 0 -34 0"/><path d="M266 90c4-7 13-7 16 1M270 100c6 2 11-2 13-7"/><path d="M249 94C249 114 262 126 280 126C298 126 304 110 303 96"/><path d="M252 80q3-3 6 0M292 76q3-3 6 0M296 104q3-3 6 0"/></g></svg>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" data-appear="up" data-dist="16" data-dur=".7" data-en="Set formats, clear prices">Feste Formate, klare Preise</h2>
+    </div>
+    <div class="fmt-grid">
+      <article class="fc" data-appear="up" data-dist="16" data-dur=".7">
+        <h3 class="fc-t">Business Lunch</h3>
+        <p class="fc-when" data-en="Mon–Fri · 11:30–14:30">Mo–Fr · 11:30–14:30</p>
+        <p class="fc-price"><span class="pr" data-p="11.9" data-p2="16.9"></span></p>
+        <ul class="fc-list">
+          <li data-en="Bentos, sushi selections, wok dishes and red curry">Bentos, Sushi-Selections, Wok und Red Curry</li>
+          <li data-en="Business Sharing Lunch for&nbsp;2:&nbsp;<span class='pr' data-p='38'></span>">Business Sharing Lunch für&nbsp;2:&nbsp;<span class="pr" data-p="38"></span></li>
+        </ul>
+        <a class="tlink" href="menu/jiro-business-lunch.pdf" target="_blank" rel="noopener"><span data-en="Lunch menu (PDF)">Lunch-Karte (PDF)</span> <b aria-hidden="true">›</b></a>
+      </article>
+      <article class="fc fc-hi" data-appear="up" data-dist="16" data-dur=".7" data-delay=".08">
+        <span class="badge" data-en="Recommended">Empfehlung</span>
+        <h3 class="fc-t" data-en="JIRO Omakase for 2">JIRO Omakase für 2</h3>
+        <p class="fc-when" data-en="Sushi platter for two">Sushiplatte für zwei</p>
+        <p class="fc-price"><span class="pr" data-p="80"></span></p>
+        <ul class="fc-list">
+          <li data-en="The sushi chef chooses the seasonal specialities">Der Sushi-Koch wählt die saisonalen Spezialitäten</li>
+          <li data-en="Omakase: “I leave it to you”">Omakase: „ich überlasse es dir“</li>
+        </ul>
+        <a class="btn btn-red" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a>
+      </article>
+      <article class="fc" data-appear="up" data-dist="16" data-dur=".7" data-delay=".16">
+        <h3 class="fc-t" data-en="Sharing menus">Sharing-Menüs</h3>
+        <p class="fc-when" data-en="Shared in the middle of the table">Zum Teilen in der Mitte</p>
+        <p class="fc-price"><span class="pr" data-p="55"></span> / <span class="pr" data-p="65"></span> <small data-en="per person">p. P.</small></p>
+        <ul class="fc-list">
+          <li data-en="Classic, Social and Urban for&nbsp;<span class='pr' data-p='55'></span>, Premium Experience for&nbsp;<span class='pr' data-p='65'></span>">Classic, Social und Urban für&nbsp;<span class="pr" data-p="55"></span>, Premium Experience für&nbsp;<span class="pr" data-p="65"></span></li>
+          <li data-en="Aperitif, five starters, mains and the JIRO Sweet&nbsp;Finale">Aperitif, fünf Vorspeisen, Hauptgänge und JIRO Sweet&nbsp;Finale</li>
+        </ul>
+        <a class="tlink" href="menu/jiro-sharing-menues.pdf" target="_blank" rel="noopener"><span data-en="View the menus (PDF)">Menüs ansehen (PDF)</span> <b aria-hidden="true">›</b></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6 GROUPS ============ -->
+<section class="grp" id="gruppen" data-tone="0">
+  <picture class="grp-pic">
+    <source media="(max-aspect-ratio: 4/5)" srcset="img/groups-m.webp">
+    <img src="img/groups.webp" alt="Der volle Gastraum am Abend: Gäste an roten Bänken, eine Kollegin von JIRO am Tisch" data-en-alt="The full dining room at night: guests on red banquettes, a JIRO team member at a table" loading="lazy" decoding="async" width="2863" height="1610">
+  </picture>
+  <i class="scrim scrim-grp" aria-hidden="true"></i>
+  <div class="grp-in wrap">
+    <div class="grp-txt">
+      <h2 class="h2 grp-h" data-en="Celebrate with up to 80 guests">Feiern mit bis zu 80 Gästen</h2>
+    </div>
+    <form class="gform" id="gform" novalidate>
+      <p class="gform-t" data-en="Plan your party">Feier anfragen</p>
+      <div class="grp-facts">
+        <p data-en="Company parties, Christmas parties and birthdays, with sharing menus served in the middle of the table.">Firmenfeiern, Weihnachtsfeiern und Geburtstage, mit Sharing-Menüs für die Mitte des Tisches.</p>
+        <p class="grp-anchor" data-en="Sharing menus from <span class='pr' data-p='55'></span> per person">Sharing-Menüs ab <span class="pr" data-p="55"></span> p. P.</p>
+      </div>
+      <fieldset class="gf gf-occ">
+        <legend data-en="Occasion">Anlass</legend>
+        <div class="chips">
+          <label><input type="radio" name="occ" value="Firmenfeier" data-en-value="Company party"><span data-en="Company party">Firmenfeier</span></label>
+          <label><input type="radio" name="occ" value="Weihnachtsfeier" data-en-value="Christmas party"><span data-en="Christmas party">Weihnachtsfeier</span></label>
+          <label><input type="radio" name="occ" value="Geburtstag" data-en-value="Birthday"><span data-en="Birthday">Geburtstag</span></label>
+          <label><input type="radio" name="occ" value="Sonstiges" data-en-value="Other"><span data-en="Other">Sonstiges</span></label>
+        </div>
+        <p class="gf-err" data-msg-de="Bitte wählen Sie einen Anlass." data-msg-en="Please choose an occasion."></p>
+      </fieldset>
+      <div class="gf-row">
+        <div class="gf">
+          <label for="gf-date" data-en="Date">Datum</label>
+          <input type="date" id="gf-date" name="date" required>
+          <p class="gf-err" data-msg-de="Bitte ein Datum ab heute wählen." data-msg-en="Please pick a date from today."></p>
+        </div>
+        <div class="gf">
+          <label for="gf-n" data-en="Guests">Gäste</label>
+          <div class="stepper">
+            <button type="button" class="st-b" data-step="-1" aria-label="Weniger Gäste" data-en-aria-label="Fewer guests">−</button>
+            <input type="number" id="gf-n" name="guests" value="20" min="10" max="80" inputmode="numeric">
+            <button type="button" class="st-b" data-step="1" aria-label="Mehr Gäste" data-en-aria-label="More guests">+</button>
+          </div>
+          <p class="gf-err" data-msg-de="10 bis 80 Gäste." data-msg-en="10 to 80 guests."></p>
+        </div>
+      </div>
+      <div class="gf">
+        <label for="gf-name">Name</label>
+        <input type="text" id="gf-name" name="name" autocomplete="name" required>
+        <p class="gf-err" data-msg-de="Bitte Ihren Namen angeben." data-msg-en="Please enter your name."></p>
+      </div>
+      <div class="gf">
+        <label for="gf-contact" data-en="Email or phone">E-Mail oder Telefon</label>
+        <input type="text" id="gf-contact" name="contact" autocomplete="email" required>
+        <p class="gf-err" data-msg-de="Bitte eine E-Mail-Adresse oder Telefonnummer angeben." data-msg-en="Please enter an email address or phone number."></p>
+      </div>
+      <button type="submit" class="btn btn-red gf-send" data-en="Send enquiry">Anfrage senden</button>
+      <p class="gf-ok" role="status" aria-live="polite"></p>
+      <a class="tlink gf-call" href="tel:+498959999602"><span data-en="Rather call: 089 59999602">Lieber anrufen: 089 59999602</span> <b aria-hidden="true">›</b></a>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 7 BAR ============ -->
+<section class="bar sec ldsec" id="bar" data-tone="1">
+  <svg class="ld ld-cocktail" viewBox="0 0 200 260" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M40 90C40 82 160 82 160 90C160 98 40 98 40 90Z"/><path d="M40 90L52 238C54 248 146 248 148 238L160 90"/><path d="M58 228C80 234 120 234 142 228"/><path d="M44 122C80 130 120 114 156 122"/><path d="M70 142L100 134L110 162L80 170Z"/><path d="M112 152L136 148L140 172L116 176Z"/><path d="M116 92C120 52 150 26 186 14C184 46 166 80 118 94"/><path d="M118 92C140 66 160 44 182 18"/><path d="M84 96L70 20L58 16"/></g></svg>
+  <div class="wrap bar-grid">
+    <figure class="bar-pic settle">
+      <picture>
+        <source media="(max-width: 760px)" srcset="img/bar-p03.webp">
+        <img src="img/bar.webp" alt="Die beleuchtete Bar unter der Blumendecke mit Papierlaternen" data-en-alt="The backlit bar under the flower ceiling with paper lanterns" loading="lazy" decoding="async" width="2400" height="1350">
+      </picture>
+    </figure>
+    <div class="bar-txt">
+      <h2 class="h2" data-appear="up" data-dist="16" data-dur=".7">Shake. Pour. JIRO.</h2>
+      <p class="lead" data-appear="up" data-dist="16" data-dur=".7" data-delay=".08" data-en="Wood tones, warm lamps and a bar you’ll want to stay at. Tell the team what you like and they will mix a drink to match.">Holztöne, warme Lampen und eine Bar, an der man gerne sitzen bleibt. Sagen Sie dem Team, was Sie mögen, und es mixt Ihnen einen passenden&nbsp;Drink.</p>
+      <ul class="drinks">
+        <li><div><h3>Jirogroni</h3><p>Shochu · Antica Formula · Campari</p></div><span class="pr" data-p="14"></span></li>
+        <li><div><h3>Matcha Sour</h3><p>Rose Sake · Gin · Matcha</p></div><span class="pr" data-p="13"></span></li>
+        <li><div><h3>Yuzu Fuego</h3><p>Tequila · Mango · Chili · Yuzu Sake</p></div><span class="pr" data-p="14"></span></li>
+        <li><div><h3>Kill Bill</h3><p data-en="In a teapot for 2 · Duke Rough Gin · passion fruit · lychee · ginger beer">In der Teekanne für 2 · Duke Rough Gin · Maracuja · Litschi · Ginger Beer</p></div><span class="pr" data-p="28"></span></li>
+      </ul>
+      <p class="small" data-en="Aperitifs <span class='pr' data-p='9.5'></span> · Mocktails <span class='pr' data-p='9'></span>">Aperitifs <span class="pr" data-p="9.5"></span> · Mocktails <span class="pr" data-p="9"></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 STATEMENT ============ -->
+<section class="stmt" id="erlebnis" data-tone="0">
+  <div class="stmt-pic settle">
+    <picture>
+      <source media="(max-aspect-ratio: 4/5)" srcset="img/statement-m.webp">
+      <img src="img/statement.webp" alt="Papierlaternen unter der Blumendecke von JIRO" data-en-alt="Paper lanterns under JIRO’s flower ceiling" loading="lazy" decoding="async" data-parallax="0.05" width="2819" height="1586">
+    </picture>
+  </div>
+  <i class="scrim scrim-stmt" aria-hidden="true"></i>
+  <div class="stmt-in">
+    <blockquote class="stmt-q">
+      <p class="stmt-h" data-en="One evening. Many impressions. Countless taste experiences.">Ein Abend. Viele Eindrücke. Unzählige Geschmacks&shy;erlebnisse.</p>
+      <p class="stmt-sub" data-en="Jiro is more than food. It’s an experience for all the senses.">Jiro ist mehr als Essen. Es ist ein Erlebnis für alle&nbsp;Sinne.</p>
+    </blockquote>
+    <p class="stmt-cite">@jiro.restaurant</p>
+  </div>
+</section>
+
+<!-- ============ 9 ROOM ============ -->
+<section class="room sec ldsec" id="raum" data-tone="2">
+  <svg class="ld ld-koi" viewBox="0 0 240 140" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 72C40 38 112 30 160 58C172 65 178 70 182 72C178 75 172 80 160 86C112 112 40 106 18 72Z"/><path d="M182 72C196 56 212 44 230 34C222 54 220 66 226 76C218 88 214 100 228 118C208 108 194 92 182 72"/><path d="M80 40C92 22 116 18 132 42"/><path d="M70 96C74 114 92 122 104 112"/><path d="M36.5 66.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"/><path d="M56 54C64 66 64 80 56 92"/><path d="M84 60c8 6 8 18 0 24M104 56c9 7 9 21 0 28M124 58c8 6 8 18 0 24M144 62c6 5 6 13 0 18"/><path d="M22 70C12 66 6 70 2 78"/><path d="M10 130C40 122 70 138 100 130S160 122 190 132"/></g></svg>
+  <div class="wrap">
+    <div class="room-head">
+      <h2 class="h2 room-h" data-appear="up" data-dist="16" data-dur=".7" data-en="The room">Der Raum</h2>
+      <p class="lead" data-appear="up" data-dist="16" data-dur=".7" data-delay=".08" data-en="Velvet chairs in magenta, mustard and teal, paper lanterns, red neon kanji above the sushi counter and a ceiling of flowers over the bar.">Samtstühle in Magenta, Senf und Petrol, Papierlaternen, rote Neon-Kanji über der Sushi-Theke und ein Himmel aus Blumen über der Bar.</p>
+    </div>
+    <div class="gal">
+      <figure class="g g1"><div class="g-in settle"><img src="img/room-long.webp" alt="Langer Blick durch den Gastraum mit Samtstühlen und rotem Neon" data-en-alt="Long view through the dining room with velvet chairs and red neon" loading="lazy" decoding="async" data-parallax="0.03" width="1440" height="1920"></div><figcaption data-en="Dining room">Gastraum</figcaption></figure>
+      <figure class="g g2"><div class="g-in settle"><img src="img/room-counter.webp" alt="Die Sushi-Theke mit roten Fliesen und Neon-Schriftzug" data-en-alt="The sushi counter with red tiles and a neon sign" loading="lazy" decoding="async" data-parallax="0.03" width="1440" height="1920"></div><figcaption data-en="Sushi counter">Sushi-Theke</figcaption></figure>
+      <figure class="g g3"><div class="g-in settle"><img src="img/room-niches.webp" alt="Blau leuchtende Nischen und Samtstühle" data-en-alt="Blue-lit niches and velvet chairs" loading="lazy" decoding="async" data-parallax="0.03" width="1440" height="1920"></div><figcaption data-en="Blue niches">Blaue Nischen</figcaption></figure>
+      <figure class="g g4"><div class="g-in settle"><img src="img/room-bar.webp" alt="Die Bar unter der Blumendecke mit Samtstühlen" data-en-alt="The bar under the flower ceiling with velvet chairs" loading="lazy" decoding="async" data-parallax="0.03" width="1440" height="1920"></div><figcaption>Bar</figcaption></figure>
+      <figure class="g g5"><div class="g-in settle"><img src="img/room-lanterns.webp" alt="Blick über die Bar auf Laternen und Neon" data-en-alt="View across the bar to lanterns and neon" loading="lazy" decoding="async" data-parallax="0.03" width="1440" height="1920"></div><figcaption data-en="At the bar">An der Bar</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 REVIEWS ============ -->
+<section class="rev sec ldsec" id="stimmen" data-tone="1">
+  <svg class="ld ld-spray" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 196C60 156 120 126 200 100C240 88 280 62 314 22"/><path d="M120 128C130 100 128 78 116 56"/><path d="M220 94C236 112 262 116 288 114"/><path d="M60 166C66 146 80 132 96 124"/><path d="M119.3 49.6a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0M111.7 56.9a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0M102.3 51.9a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0M104.1 41.5a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0M114.6 40.1a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0M113.5 48.0a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"/><path d="M205.6 105.1a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0M193.1 108.2a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0M186.2 97.2a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0M194.5 87.3a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0M206.5 92.2a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0M200.9 98.0a3.1 3.1 0 1 0 6.2 0a3.1 3.1 0 1 0 -6.2 0"/><path d="M295.0 112.0a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0M289.5 119.6a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0M280.5 116.7a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0M280.5 107.3a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0M289.5 104.4a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0M289.8 112.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"/><path d="M316.3 20.4a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M309.5 25.0a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M303.0 19.9a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M305.8 12.2a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M314.0 12.5a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M312.0 18.0a2.0 2.0 0 1 0 4.0 0a2.0 2.0 0 1 0 -4.0 0"/><path d="M99.8 121.5a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M92.2 124.8a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M86.7 118.7a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M90.9 111.6a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M98.9 113.3a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M96.0 118.0a2.0 2.0 0 1 0 4.0 0a2.0 2.0 0 1 0 -4.0 0"/><path d="M157.0 110.0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M247.0 72.0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M37.5 176.0a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"/></g></svg>
+  <div class="wrap">
+    <div class="rev-head">
+      <h2 class="h2" data-appear="up" data-dist="16" data-dur=".7" data-en="What guests say">Was Gäste sagen</h2>
+      <div class="score" data-appear="up" data-dist="16" data-dur=".7" data-delay=".08">
+        <div class="score-big"><b data-en="4.7">4,7</b><span class="stars" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></div>
+        <p data-en="729 Google reviews">729 Google-Bewertungen</p>
+        <p class="score-ot" data-en="OpenTable 4.6 · 364 reviews · food 4.8">OpenTable 4,6 · 364 Bewertungen · Essen 4,8</p>
+      </div>
+    </div>
+    <div class="rv-track" id="rvTrack" tabindex="0" aria-label="Bewertungen" data-en-aria-label="Reviews">
+      <figure class="q"><blockquote lang="de">„Für mich ist Jiro das beste Restaurant in ganz München! 😍 Ich gehe jedes Jahr hier essen und bin jedes Mal aufs Neue&nbsp;begeistert.“</blockquote><p class="q-en" data-en="“For me Jiro is the best restaurant in all of Munich! I eat here every year and I’m thrilled every time.”"></p><figcaption><b>Nicole G.</b><span data-en="Google · Local Guide">Google · Local Guide</span></figcaption></figure>
+      <figure class="q"><blockquote lang="de">„Das Essen war erneut hervorragend, frisch, geschmacklich perfekt abgestimmt und wunderschön angerichtet. Man merkt sofort, dass hier viel Wert auf Qualität und Details gelegt wird.“</blockquote><p class="q-en" data-en="“The food was excellent again: fresh, perfectly balanced and beautifully plated. You notice right away how much care goes into quality and detail.”"></p><figcaption><b>Natalia B.</b><span>Google</span></figcaption></figure>
+      <figure class="q"><blockquote lang="de">„Gutes Essen mit tollen Kreationen, netter Service und ein Ambiente dass nicht den sonst oft typisch nüchternen Asien Style&nbsp;ausstrahlt.“</blockquote><p class="q-en" data-en="“Good food with great creations, friendly service and an ambience that doesn’t have the often typical, plain Asian style.”"></p><figcaption><b>Michael</b><span>OpenTable</span></figcaption></figure>
+      <figure class="q"><blockquote lang="de">„Sehr freundliches und fähiges Personal, dass auch sehr gut auf Zwei kleine Sonderwünsche eingegangen ist. Essen wird für mich ansprechend präsentiert und es schmeckt noch besser.“</blockquote><p class="q-en" data-en="“Very friendly and capable staff who handled two small special requests very well. The food is beautifully presented and tastes even better.”"></p><figcaption><b>Holger</b><span>OpenTable</span></figcaption></figure>
+      <figure class="q"><blockquote lang="de">„Nochmals vielen Dank, dass ihr meine Geburtstagsfeier zu einem unvergesslichen Erlebnis gemacht habt!“</blockquote><p class="q-en" data-en="“Thank you again for making my birthday party an unforgettable experience!”"></p><figcaption><b>Rabia V.</b><span>Google</span></figcaption></figure>
+      <figure class="q"><blockquote lang="de">„Sehr schönes Restaurant, aufmerksamer Service und sehr gutes Essen. Hatten eine gemischte Vorspeisenplatte und eine gemischte Sushiplatte. Alles sehr gut und frisch.“</blockquote><p class="q-en" data-en="“A very beautiful restaurant, attentive service and very good food. We had a mixed starter platter and a mixed sushi platter. Everything very good and fresh.”"></p><figcaption><b>Birgit</b><span>OpenTable</span></figcaption></figure>
+    </div>
+    <div class="ctrl rv-ctrl" data-for="rvTrack">
+      <button type="button" class="arw" data-dir="-1" aria-label="Zurück" data-en-aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="arw" data-dir="1" aria-label="Weiter" data-en-aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="prog" aria-hidden="true"><i></i></div>
+    </div>
+    <p class="rev-note" data-en="Quotes in the original German, with an English translation.">Zitate im Original von Google und OpenTable.</p>
+  </div>
+</section>
+
+<!-- ============ 11 RESERVATION PEAK ============ -->
+<section class="peak" id="besuch" data-tone="0">
+  <picture class="peak-pic" data-fire="peak">
+    <source media="(max-aspect-ratio: 4/5)" srcset="img/reserve-m.webp">
+    <img src="img/reserve.webp" alt="Die Lounge-Ecke von JIRO am Abend mit Rattanlampe und Samtsesseln" data-en-alt="JIRO’s lounge corner at night with a rattan lamp and velvet chairs" loading="lazy" decoding="async" width="2560" height="1441">
+  </picture>
+  <i class="scrim scrim-peak" aria-hidden="true"></i>
+  <div class="peak-in wrap">
+    <h2 class="peak-h" data-en="Your table is waiting.">Dein Tisch wartet.</h2>
+    <div class="peak-act">
+      <div class="peak-btns">
+        <a class="btn btn-red btn-lg" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Book a table">Tisch reservieren</a>
+        <a class="tlink peak-call" href="tel:+498959999602"><span data-en="Call 089 59999602">Anrufen 089 59999602</span> <b aria-hidden="true">›</b></a>
+      </div>
+      <p class="peak-info" data-en="Mon–Fri 11:30–14:30 &amp; 17:30–23:30 · Sat 17:30–23:30 · Sun from 17:00<br>Alter Messeplatz&nbsp;8 · 80339&nbsp;Munich · by&nbsp;the&nbsp;Theresienwiese">Mo–Fr 11:30–14:30 &amp; 17:30–23:30 · Sa 17:30–23:30 · So ab&nbsp;17:00<br>Alter Messeplatz&nbsp;8 · 80339&nbsp;München · an&nbsp;der&nbsp;Theresienwiese</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ 12 FOOTER ============ -->
+<footer class="foot" data-tone="2">
+  <div class="wrap visit-grid">
+      <div class="hours">
+        <h3 class="h3" data-en="Opening hours">Öffnungszeiten</h3>
+        <table>
+          <tr><th data-en="Mon–Thu">Mo–Do</th><td>11:30–14:30<br>17:30–23:30 <em class="tbc" data-en="[to be confirmed]">[zu bestätigen]</em></td></tr>
+          <tr><th data-en="Fri">Fr</th><td>11:30–14:30<br>17:30–23:30</td></tr>
+          <tr><th data-en="Sat">Sa</th><td>17:30–23:30</td></tr>
+          <tr><th data-en="Sun">So</th><td>17:00–23:30 <em class="tbc" data-en="[to be confirmed]">[zu bestätigen]</em></td></tr>
+        </table>
+        <p class="small" data-en="Business Lunch Mon–Fri 11:30–14:30.">Business Lunch Mo–Fr 11:30–14:30.</p>
+      </div>
+      <div class="addr">
+        <h3 class="h3" data-en="Find us">Anfahrt</h3>
+        <p class="addr-main">Alter Messeplatz 8<br>80339 <span data-en="Munich">München</span></p>
+        <p data-en="Schwanthalerhöhe, right next to the Theresienwiese">Schwanthalerhöhe, direkt an der Theresienwiese</p>
+        <ul class="addr-list">
+          <li><b>U-Bahn</b> Schwanthalerhöhe</li>
+          <li><b data-en="Parking">Parken</b> <span data-en="on the street">auf der Straße</span></li>
+          <li><b>E-Mail</b> <a href="mailto:info@jiro-munich.de">info@jiro-munich.de</a></li>
+        </ul>
+        <a class="tlink" href="https://www.google.com/maps/search/?api=1&amp;query=JIRO+Restaurant%2C+Alter+Messeplatz+8%2C+80339+M%C3%BCnchen" target="_blank" rel="noopener"><span data-en="Open in Google Maps">In Google Maps öffnen</span> <b aria-hidden="true">›</b></a>
+      </div>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=JIRO+Restaurant%2C+Alter+Messeplatz+8%2C+80339+M%C3%BCnchen" target="_blank" rel="noopener" aria-label="JIRO in Google Maps öffnen" data-en-aria-label="Open JIRO in Google Maps">
+        <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="440" fill="#1d1715"/>
+          <g fill="none" stroke="#2c2421" stroke-width="10" stroke-linecap="round">
+            <path d="M-20 92 L620 70"/><path d="M-20 180 L250 168 L620 150"/><path d="M120 -20 L150 460"/><path d="M300 -20 L262 170"/><path d="M455 -20 L470 160"/><path d="M-20 300 L130 290"/>
+          </g>
+          <g fill="none" stroke="#251e1b" stroke-width="5"><path d="M-20 40 L620 22"/><path d="M60 -20 L78 460"/><path d="M380 -20 L392 162"/><path d="M-20 240 L140 232"/><path d="M-20 360 L140 352"/></g>
+          <path d="M248 188 C 330 172, 520 168, 600 176 L600 440 L232 440 C 214 360, 214 260, 248 188 Z" fill="#241c19" stroke="#2f2622" stroke-width="2"/>
+          <text x="420" y="330" fill="#b0a397" font-family="Satoshi, sans-serif" font-size="16" letter-spacing="2.4" text-anchor="middle">THERESIENWIESE</text>
+          <g transform="translate(152 96)"><circle r="7" fill="#1d1715" stroke="#b9ada2" stroke-width="2"/><text x="14" y="-10" fill="#c4b8ad" font-family="Satoshi, sans-serif" font-size="16">U Schwanthalerhöhe</text></g>
+          <g transform="translate(206 176)"><circle r="26" fill="#D52025" opacity=".18"/><circle r="9" fill="#D52025"/><text x="18" y="34" fill="#f3ece4" font-family="Satoshi, sans-serif" font-size="17" font-weight="500">JIRO · Alter Messeplatz 8</text></g>
+        </svg>
+        <span class="map-cta" data-en="Open map ›">Karte öffnen ›</span>
+      </a>
+    </div>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="img/logo.webp" alt="JIRO" width="2400" height="936" loading="lazy" decoding="async">
+      <p>Asian Flavour Journey</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#signatures">Signatures</a>
+      <a href="#menu" data-en="Menu">Speisekarte</a>
+      <a href="#gruppen" data-en="Groups">Gruppen</a>
+      <a href="#bar">Bar</a>
+      <a href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" data-en="Reserve">Reservieren</a>
+      <a href="https://www.instagram.com/jiro.restaurant/" target="_blank" rel="noopener">Instagram @jiro.restaurant</a>
+    </nav>
+    <div class="foot-info">
+      <p><a href="tel:+498959999602">089 59999602</a><br><a href="mailto:info@jiro-munich.de">info@jiro-munich.de</a></p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© JIRO Restaurant <span data-en="Munich">München</span></span>
+    <span><button type="button" class="linkbtn" data-legal="imp">Impressum</button> · <button type="button" class="linkbtn" data-legal="dsg" data-en="Privacy">Datenschutz</button></span>
+  </div>
+</footer>
+
+<!-- mobile sticky bar -->
+<div class="sbar" id="sbar" aria-hidden="true">
+  <a class="btn btn-red" href="https://www.opentable.de/r/jiro-restaurant-munchen" target="_blank" rel="noopener" tabindex="-1" data-en="Book a table">Tisch reservieren</a>
+  <a class="btn btn-glass" href="tel:+498959999602" tabindex="-1" data-en="Call">Anrufen</a>
+</div>
+
+<!-- legal overlay -->
+<div class="legal" id="legal" role="dialog" aria-modal="true" aria-labelledby="legalTitle" hidden>
+  <div class="legal-box" data-lenis-prevent>
+    <button type="button" class="legal-x" aria-label="Schließen" data-en-aria-label="Close"></button>
+    <div class="legal-doc" data-doc="imp">
+      <h2 id="legalTitle" class="h3">Impressum</h2>
+      <p class="tbc-note" data-en="Draft based on the current website, [to be confirmed] by the operator.">Entwurf nach der aktuellen Website, [zu bestätigen] durch den Betreiber.</p>
+      <h4 data-en="Information pursuant to § 5 DDG">Angaben gemäß § 5 DDG</h4>
+      <p>Emikan GmbH<br>Marktstr. 6<br>80802 <span data-en="Munich">München</span></p>
+      <h4 data-en="Represented by">Vertreten durch</h4>
+      <p>Duc Nguyen &amp; Phong Lam Nguyen <em class="tbc" data-en="[role to be confirmed]">[Funktion zu bestätigen]</em></p>
+      <h4 data-en="Contact">Kontakt</h4>
+      <p><span data-en="Phone">Telefon</span>: 089 59999602<br>E-Mail: info@jiro-munich.de <em class="tbc" data-en="[to be confirmed; the current imprint lists info@shami-kitchen.de]">[zu bestätigen; das aktuelle Impressum nennt info@shami-kitchen.de]</em></p>
+      <h4 data-en="Register entry and VAT ID">Registereintrag und USt-IdNr.</h4>
+      <p><em class="tbc" data-en="[register court, HRB number and VAT ID to be confirmed]">[Registergericht, HRB-Nummer und USt-IdNr. zu bestätigen]</em></p>
+      <h4 data-en="Restaurant">Restaurant</h4>
+      <p>JIRO Restaurant · Alter Messeplatz 8 · 80339 <span data-en="Munich">München</span></p>
+    </div>
+    <div class="legal-doc" data-doc="dsg" hidden>
+      <h2 class="h3" data-en="Privacy policy">Datenschutz</h2>
+      <p class="tbc-note" data-en="Short draft, [to be confirmed] by the operator before going live.">Kurzer Entwurf, vor dem Livegang [zu bestätigen] durch den Betreiber.</p>
+      <h4 data-en="Controller">Verantwortlicher</h4>
+      <p>Emikan GmbH, Marktstr. 6, 80802 <span data-en="Munich">München</span>, info@jiro-munich.de</p>
+      <h4 data-en="No tracking, no cookies">Keine Cookies, kein Tracking</h4>
+      <p data-en="This page sets no cookies and loads no analytics or advertising tools. Fonts and images are served from our own server.">Diese Seite setzt keine Cookies und lädt keine Analyse- oder Werbedienste. Schriften und Bilder liegen auf unserem eigenen Server.</p>
+      <h4 data-en="Hosting and server logs">Hosting und Server-Logfiles</h4>
+      <p data-en="When you visit the page, the host processes technically necessary access data (e.g. IP address, time). <em class='tbc'>[host and retention period to be confirmed]</em>">Beim Aufruf verarbeitet der Hoster technisch notwendige Zugriffsdaten (z. B. IP-Adresse, Uhrzeit). <em class="tbc">[Hoster und Speicherdauer zu bestätigen]</em></p>
+      <h4 data-en="External links">Externe Links</h4>
+      <p data-en="Reservations go through OpenTable; the map and Instagram open Google Maps and Instagram. Data is only passed to these providers when you click the link, under their privacy policies.">Reservierungen laufen über OpenTable, Karte und Instagram öffnen Google Maps bzw. Instagram. Daten gehen erst beim Klick auf den Link an diese Anbieter, nach deren Datenschutzbestimmungen.</p>
+      <h4 data-en="Email and phone">E-Mail und Telefon</h4>
+      <p data-en="If you contact us, we use your details only to handle your request.">Wenn Sie uns kontaktieren, nutzen wir Ihre Angaben nur zur Bearbeitung Ihrer Anfrage.</p>
+      <h4 data-en="Your rights">Ihre Rechte</h4>
+      <p data-en="You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to lodge a complaint with a supervisory authority.">Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Aufsichtsbehörde.</p>
+    </div>
+  </div>
+</div>
+
+<canvas class="embers" id="embers" aria-hidden="true"></canvas>
+
+<script src="js/lenis.min.js" defer></script>
+<script src="js/config.js?v=2" defer></script>
+<script src="js/motion-kit.js?v=2" defer></script>
+<script src="js/embers.js?v=2" defer></script>
+<script src="js/site.js?v=2" defer></script>
+</body>
+</html>

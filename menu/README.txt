@@ -1,0 +1,1 @@
+The 4 menu PDFs (jiro-speisekarte.pdf, jiro-business-lunch.pdf, jiro-sharing-menues.pdf, jiro-getraenke-dessert.pdf) are left out of this ZIP to keep it small. Copy them into this folder before deploying.
